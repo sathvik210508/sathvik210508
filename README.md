@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:0D1117,50:075985,100:0EA5E9&text=SATHVIK%20KIRAN&fontColor=FFFFFF&fontSize=48&fontAlignY=50&animation=fadeIn" width="100%" />
@@ -76,7 +75,7 @@ A smart food redistribution platform connecting surplus food sources with commun
 
 **Focus:** Full-Stack Development · Food Redistribution · Sustainability
 
-<a href="YOUR_REPLATE_REPOSITORY_URL">
+<a href="https://github.com/sathvik210508?tab=repositories">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-38BDF8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -158,15 +157,7 @@ A software application focused on organizing hospital operations and streamlinin
 
 </div>
 
-## 08. GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=sathvik210508&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="100%"/>
-
-</div>
-
-## 09. Contribution Snake 🐍
+## 08. Contribution Snake 🐍
 
 <div align="center">
 
@@ -180,7 +171,7 @@ A software application focused on organizing hospital operations and streamlinin
 
 </div>
 
-## 10. Let's Connect
+## 09. Let's Connect
 
 <div align="center">
 
