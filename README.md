@@ -1,163 +1,178 @@
-# 👋 Hi, I'm B. Sathvik Kiran
+\<!--
+&#x20; B. Sathvik Kiran | GitHub Profile README
+&#x20; Theme: Midnight Teal + Electric Blue
+&#x20; Replace YOUR_REPLATE_REPO_URL with your actual repository URL.
+\-->
 
-<h3 align="center">AI & Data Science Undergraduate | Aspiring Software Engineer | Full-Stack Developer | AI/ML Enthusiast</h3>
+\<div align="center">
 
-<p align="center">
-  <a href="https://sathvik210508.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://github.com/sathvik210508">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/u/sathvik2105/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-</p>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi%2C+I](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=25\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=750\&lines=Hi%2C+I)'m+B.+Sathvik+Kiran+%F0%9F%91%8B;Full-Stack+Developer+%7C+AI%2FML+Enthusiast;Building+Ideas+Into+Real-World+Solutions;Always+Learning.+Always+Building." alt="Typing SVG" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sathvik210508&label=PROFILE%20VIEWS&color=blue&style=flat-square" alt="Profile Views" />
-</p>
+\<h3>AI & Data Science Undergraduate · Full-Stack Developer · Aspiring Software Engineer\</h3>
+
+\<p>   \<a href="[https://sathvik210508.github.io/](https://sathvik210508.github.io/)">     \<img src="[https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<a href="[https://github.com/sathvik210508](https://github.com/sathvik210508)">     \<img src="[https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-111827?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://leetcode.com/u/sathvik2105/](https://leetcode.com/u/sathvik2105/)">     \<img src="[https://img.shields.io/badge/LeetCode-F59E0B?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-F59E0B?style=for-the-badge\&logo=leetcode\&logoColor=black)" />   \</a>   \<a href="[https://www.kaggle.com/chintusathvik2105](https://www.kaggle.com/chintusathvik2105)">     \<img src="[https://img.shields.io/badge/Kaggle-0EA5E9?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-0EA5E9?style=for-the-badge\&logo=kaggle\&logoColor=white)" />   \</a> \</p>
+
+\<img src="[https://komarev.com/ghpvc/?username=sathvik210508&label=PROFILE+VIEWS&color=0EA5E9&style=flat-square](https://komarev.com/ghpvc/?username=sathvik210508\&label=PROFILE+VIEWS\&color=0EA5E9\&style=flat-square)" alt="Profile views" />
+
+\</div>
 
 ---
 
-## 🚀 About Me
+## `01` · About Me
 
-I'm an AI & Data Science undergraduate at **Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad**, passionate about software engineering, full-stack development, and artificial intelligence.
+```yaml
+name: B. Sathvik Kiran
+education: B.Tech - Artificial Intelligence & Data Science
+college: Chaitanya Bharathi Institute of Technology (CBIT)
+location: Hyderabad, India
 
-I enjoy turning ideas into practical applications, solving algorithmic problems, and exploring technologies that can make a real-world impact.
+interests:
+  - Software Engineering
+  - Full-Stack Development
+  - Artificial Intelligence & Machine Learning
+  - Data Structures & Algorithms
+  - Open Source Development
 
-- 🎓 Pursuing B.Tech in Artificial Intelligence & Data Science.
-- 💻 Practicing Data Structures and Algorithms using C++.
-- 🌐 Building full-stack web applications.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🏆 Interested in hackathons, open-source contributions and collaborative development.
-- 📈 Continuously improving my problem-solving and engineering skills.
+currently_focusing:
+  - C++ and Problem Solving
+  - JavaScript and Full-Stack Development
+  - AI/ML Applications
+  - Building Real-World Projects
+```
 
-**My philosophy:** Build. Learn. Improve. Repeat.
+I'm an enthusiastic developer who enjoys building practical applications, exploring emerging technologies, and solving problems through code.
 
-## 🎯 Current Focus
+I believe in learning by building, experimenting with new ideas, and continuously improving my engineering skills.
 
-- Strengthening Data Structures & Algorithms.
-- Improving JavaScript and full-stack development.
-- Exploring AI/ML applications.
-- Building practical and scalable software projects.
-- Contributing to open-source projects.
+## `02` · What I'm Working On
 
-## 🛠️ Tech Stack & Tools
+- 🔭 Developing **Repo Lens** – a tool to help developers explore and understand unfamiliar codebases.
+- 🌱 Strengthening my skills in Full-Stack Development and AI/ML.
+- 💡 Exploring innovative solutions through hackathons and collaborative projects.
+- 🤝 Interested in open-source contributions and meaningful collaborations.
 
-**Programming Languages**
+## `03` · Featured Projects
 
-<p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+\<h3>01. Skill Intelligence Platform\</h3>
+
+An academia-industry skill mapping and placement platform designed to bridge the gap between student capabilities and industry requirements.
+
+**Focus:** Skill Mapping · AI · Placement Technology
+
+\<a href="[https://github.com/sathvik210508/Project-sih](https://github.com/sathvik210508/Project-sih)">
+&#x20; \<img src="[https://img.shields.io/badge/Explore_Project-38BDF8?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_Project-38BDF8?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+
+\</td>
+\<td width="50%" valign="top">
+
+\<h3>02. REPLATE\</h3>
+
+A smart food redistribution platform designed to connect surplus food sources with communities in need, reducing food waste and encouraging sustainability.
+
+**Focus:** Full-Stack Development · Food Redistribution · Sustainability
+
+\<a href="YOUR_REPLATE_REPO_URL">
+&#x20; \<img src="[https://img.shields.io/badge/Explore_Project-38BDF8?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_Project-38BDF8?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+
+\</td>
+\</tr>
+\<tr>
+\<td colspan="2" valign="top">
+
+\<h3>03. Hospital Management System\</h3>
+
+A software application focused on streamlining hospital-related operations and organizing healthcare management workflows.
+
+**Focus:** Application Development · Database Management
+
+\<a href="[https://github.com/sathvik210508/hospital_management_system](https://github.com/sathvik210508/hospital_management_system)">
+&#x20; \<img src="[https://img.shields.io/badge/Explore_Project-38BDF8?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore_Project-38BDF8?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+
+\</td>
+\</tr>
+\</table>
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/sathvik210508?tab=repositories](https://github.com/sathvik210508?tab=repositories)">
+&#x20;   \<img src="[https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8](https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-0F172A?style=for-the-badge\&logo=github\&logoColor=38BDF8)" />
+&#x20; \</a>
+\</p>
+
+## `04` · Tech Stack
+
+**Languages**
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=cpp,java,python,js](https://skillicons.dev/icons?i=cpp,java,python,js)" />
+\</p>
 
 **Frontend Development**
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" />
+\</p>
 
 **Backend & Database**
 
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb](https://skillicons.dev/icons?i=nodejs,express,mongodb)" /> \</p>
 
-**AI, Data Science & Tools**
+**Data Science & Developer Tools**
 
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=numpy,pandas,git,github,vscode](https://skillicons.dev/icons?i=numpy,pandas,git,github,vscode)" /> \</p>
 
-## 💼 Featured Projects
+## `05` · GitHub Analytics
 
-### 1. Skill Intelligence Platform
-An academia-industry skill mapping and placement platform designed to connect student competencies with industry requirements.
+\<div align="center">
 
-🔗 [View Repository](https://github.com/sathvik210508/Project-sih)
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=sathvik210508&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=sathvik210508\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&icon_color=38BDF8\&text_color=C9D1D9\&rank_icon=github)" alt="GitHub Stats" />
 
-### 2. KrishiRakshak AI
-An AI-powered agricultural solution focused on helping farmers identify potential crop risks and make informed decisions.
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sathvik210508&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=sathvik210508\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&text_color=C9D1D9)" alt="Top Languages" />
 
-🔗 [View Repository](https://github.com/sathvik210508/krishirakshak-ai)
+\</div>
 
-### 3. AI-Enabled Drone Threat Simulation Trainer
-A simulation-based project exploring AI-enabled drone and counter-drone threat scenarios.
+## `06` · Contribution Streak
 
-🔗 [View Repository](https://github.com/sathvik210508/Al-Enabled-Drone-Counter-Drone-Threat-Simulation-Trainer)
+\<div align="center">
 
-### 4. Hospital Management System
-A software project focused on organizing and managing hospital-related workflows.
+\<img src="[https://streak-stats.demolab.com?user=sathvik210508&theme=transparent&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=94A3B8](https://streak-stats.demolab.com?user=sathvik210508\&theme=transparent\&hide_border=true\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8\&sideLabels=C9D1D9\&dates=94A3B8)" alt="GitHub Streak" />
 
-🔗 [View Repository](https://github.com/sathvik210508/hospital_management_system)
+\</div>
 
-<p align="center">
-  <a href="https://github.com/sathvik210508?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Projects-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+## `07` · Contribution Activity
 
-## 📊 GitHub Analytics
+\<div align="center">
 
-<p align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=sathvik210508&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sathvik210508&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
-</p>
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=sathvik210508&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=sathvik210508\&bg_color=0D1117\&color=38BDF8\&line=0EA5E9\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" alt="Contribution Activity Graph" />
 
-## 🔥 Contribution Streak
+\</div>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sathvik210508&theme=dark&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
+## `08` · GitHub Achievements
 
-## 📈 Contribution Activity
+\<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sathvik210508&theme=github-compact&hide_border=true" alt="GitHub Contribution Activity Graph" />
-</p>
+\<img src="[https://github-profile-trophy.vercel.app/?username=sathvik210508&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1&column=6](https://github-profile-trophy.vercel.app/?username=sathvik210508\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=8\&row=1\&column=6)" width="100%" alt="GitHub Trophies" />
 
-## 💻 Coding Profiles
+\</div>
 
-<p align="center">
-  <a href="https://leetcode.com/u/sathvik2105/">
-    <img src="https://img.shields.io/badge/LeetCode-Solve%20Problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-  <a href="https://www.kaggle.com/chintusathvik2105">
-    <img src="https://img.shields.io/badge/Kaggle-Explore%20Data-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
-  </a>
-</p>
+## `09` · Let's Connect
 
-## 🤝 Connect With Me
+\<div align="center">
 
-<p align="center">
-  <a href="https://github.com/sathvik210508">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://sathvik210508.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+\<a href="[https://github.com/sathvik210508](https://github.com/sathvik210508)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://sathvik210508.github.io/](https://sathvik210508.github.io/)">   \<img src="[https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge\&logo=googlechrome\&logoColor=white)" /> \</a> \<a href="[https://leetcode.com/u/sathvik2105/](https://leetcode.com/u/sathvik2105/)">   \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" /> \</a> \<a href="[https://www.kaggle.com/chintusathvik2105](https://www.kaggle.com/chintusathvik2105)">   \<img src="[https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)" /> \</a>
 
----
+\<br/>\<br/>
 
-<p align="center">
-  <b>💡 Building, breaking, learning, and building again.</b>
-</p>
+**Building. Learning. Innovating.**
 
-<p align="center">
-  ⭐ If you find my projects interesting, consider giving them a star!
-</p>
+*Turning ideas into code, and code into impact.*
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0369A1,100:0EA5E9&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:0369A1,100:0EA5E9\&height=100\&section=footer)" width="100%" />
+
+\</div>
