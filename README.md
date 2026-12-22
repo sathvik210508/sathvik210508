@@ -153,7 +153,11 @@ A software application focused on organizing hospital operations and streamlinin
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sathvik210508&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
+<a href="https://github.com/sathvik210508">
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sathvik210508&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Sathvik's GitHub Contribution Activity Graph"/>
+
+</a>
 
 </div>
 
