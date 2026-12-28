@@ -52,58 +52,42 @@ I'm passionate about software engineering, full-stack development, and artificia
 
 ## 03. Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-<h3>01. Skill Intelligence Platform</h3>
+\<h3>01. Skill Intelligence Platform\</h3>
 
-An academia-industry skill mapping and placement platform designed to connect student competencies with industry requirements.
+An AI-powered academia-industry skill mapping and placement platform connecting student competencies with industry requirements.
 
 **Focus:** AI · Skill Mapping · Placement Technology
 
-<a href="https://github.com/sathvik210508/Project-sih">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-38BDF8?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<a href="[https://github.com/sathvik210508/AI-Skill-Intelligence-Platform](https://github.com/sathvik210508/AI-Skill-Intelligence-Platform)">VIEW PROJECT ↗\</a>
 
-</td>
-<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
 
-<h3>02. REPLATE</h3>
+\<h3>02. REPLATE\</h3>
 
-A smart food redistribution platform connecting surplus food sources with communities in need, helping reduce food waste and promote sustainability.
+A smart food redistribution platform connecting surplus food sources with communities in need, reducing food waste and promoting sustainability.
 
 **Focus:** Full-Stack Development · Food Redistribution · Sustainability
 
-<a href="https://github.com/sathvik210508?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-38BDF8?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<a href="[https://github.com/sathvik210508/REPLATE-A-Smart-Food-Redistribution-and-Community-Impact-Platform](https://github.com/sathvik210508/REPLATE-A-Smart-Food-Redistribution-and-Community-Impact-Platform)">VIEW PROJECT ↗\</a>
 
-</td>
-</tr>
+\</td> \</tr> \<tr> \<td colspan="2" valign="top">
 
-<tr>
-<td colspan="2" valign="top">
+\<h3>03. AI Coal Mine Governance System\</h3>
 
-<h3>03. Hospital Management System</h3>
+An AI-powered coal mine governance and compliance monitoring platform featuring predictive safety intelligence, GIS monitoring, statutory compliance workflows and tamper-evident audit trails.
 
-A software application focused on organizing hospital operations and streamlining healthcare management workflows.
+**Focus:** AI · Full-Stack Development · GIS · Safety & Compliance
 
-**Focus:** Application Development · Database Management
+\<a href="[https://github.com/sathvik210508/SIH26024-AI-coal-mine-governance-system](https://github.com/sathvik210508/SIH26024-AI-coal-mine-governance-system)">VIEW PROJECT ↗\</a>
 
-<a href="https://github.com/sathvik210508/hospital_management_system">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-38BDF8?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\</td>
+\</tr>
+\</table>
 
-</td>
-</tr>
-</table>
-
-<div align="center">
-<a href="https://github.com/sathvik210508?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8"/>
-</a>
-</div>
 
 ## 04. Tech Stack
 
