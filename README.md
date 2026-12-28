@@ -85,13 +85,13 @@ A smart food redistribution platform connecting surplus food sources with commun
 <tr>
 <td colspan="2" valign="top">
 
-<h3>03. Hospital Management System</h3>
+<h3>03. AI Coal Mine Governance System</h3>
 
-A software application focused on organizing hospital operations and streamlining healthcare management workflows.
+An AI-powered coal mine governance and compliance monitoring platform designed to improve mine safety, streamline statutory compliance, and support intelligent decision-making.
 
-**Focus:** Application Development · Database Management
+**Focus:** Artificial Intelligence · Full-Stack Development · Mine Safety · Governance
 
-<a href="https://github.com/sathvik210508/hospital_management_system">
+<a href="https://github.com/sathvik210508/SIH26024-AI-coal-mine-governance-system">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-38BDF8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
